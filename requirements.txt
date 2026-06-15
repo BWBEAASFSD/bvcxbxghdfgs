@@ -1,0 +1,8 @@
+aiogram==3.13.1
+aiosqlite==0.20.0
+python-dotenv==1.0.1
+aiohttp>=3.9
+qrcode[pil]>=7.4
+# для запуска тестов (опционально):
+pytest>=8.0
+pytest-asyncio>=0.23

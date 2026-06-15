@@ -1,0 +1,8 @@
+.env
+bot.db
+*.db
+__pycache__/
+*.pyc
+.pytest_cache/
+media/categories/*
+!media/categories/.gitkeep
